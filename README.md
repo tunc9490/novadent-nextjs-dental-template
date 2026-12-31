@@ -11,7 +11,7 @@ Production-ready **Next.js & Tailwind CSS** website templates for dental clinics
 
 ## Get It
 
-[Buy on Gumroad]([GUMROAD_LINK])
+[Buy on Gumroad](https://tuncpoyracikli.gumroad.com/l/novadent-nextjs-template)
 
 ## Features
 
